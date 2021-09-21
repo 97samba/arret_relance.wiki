@@ -13,21 +13,22 @@ En même temps que l'utilisateur saisie les informations, l'application fait aus
 
 # Technologies:
 MERN: Mongo db, Express, React, Node
+
 Sélénium
 Powershell
 IIS
 Bash
 Jenkins
 
-#Interface : 
+# Interface:
 
-##DashBoard:
+## DashBoard:
 ![DashBoard](https://github.com/97samba/arret_relance/blob/main/Paros-dashboard.PNG)
 
 ## Création de scripts:
 ![Create](https://github.com/97samba/arret_relance/blob/main/paros-creation.PNG)
 
-##Gestion
+## Gestion
 ![Create](https://github.com/97samba/arret_relance/blob/main/paros-gestion.PNG)
 
 A suivre
