@@ -13,6 +13,11 @@ En même temps que l'utilisateur saisie les informations, l'application fait aus
 
 # Technologies:
 MERN: Mongo db, Express, React, Node
+Sélénium
+Powershell
+IIS
+Bash
+Jenkins
 
 #Interface : 
 
